@@ -9,6 +9,8 @@ function App() {
   const axios = new Axios()
 
 
+  
+
   const getNaverData = async () => {
     const data = await axios.get("http://www.google.com");
     console.log({ data })
